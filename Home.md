@@ -1,5 +1,5 @@
-== Personal Bookmarks ==
-* [https://outlook.live.com/mail/ Email]
+# Personal Bookmarks
+* [Email](https://outlook.live.com/mail/)
 * [https://outlook.live.com/calendar/ Calendar]
 * [https://www.messenger.com Messenger]
 * [https://www.pandora.com Pandora]

@@ -1,9 +1,11 @@
 # Personal Bookmarks
-* [Email](https://outlook.live.com/mail/)
-* [Calendar](https://outlook.live.com/calendar/)
+* [To Do](https://todo.microsoft.com)
+* [Email](https://outlook.live.com/mail)
+* [Calendar](https://outlook.live.com/calendar)
 * [Messenger](https://www.messenger.com)
 * [Pandora](https://www.pandora.com)
-* [ESAR Mission Line](https://respond.kcesar.org/)
+* [Netflix](https://www.netflix.com)
+* [ESAR Mission Line](https://respond.kcesar.org)
 * [Bitlocker Recovery Keys](https://onedrive.live.com/recoverykey)
 
 # Work Bookmarks

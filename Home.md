@@ -6,8 +6,6 @@
 * [ESAR Mission Line](https://respond.kcesar.org/)
 * [Bitlocker Recovery Keys](https://onedrive.live.com/recoverykey)
 
-***
-
 # Work Bookmarks
 * [Email](https://outlook.office.com/owa/)
 * [Calendar](https://outlook-sdf.office.com/owa/?path=/calendar/view/Month)

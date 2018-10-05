@@ -1,16 +1,16 @@
 # Personal Bookmarks
 * [Email](https://outlook.live.com/mail/)
-* [https://outlook.live.com/calendar/ Calendar]
-* [https://www.messenger.com Messenger]
-* [https://www.pandora.com Pandora]
-* [https://respond.kcesar.org/ ESAR Mission Line]
-* [https://onedrive.live.com/recoverykey Bitlocker Recovery Keys]
+* [Calendar](https://outlook.live.com/calendar/)
+* [Messenger](https://www.messenger.com)
+* [Pandora](https://www.pandora.com)
+* [ESAR Mission Line](https://respond.kcesar.org/)
+* [Bitlocker Recovery Keys](https://onedrive.live.com/recoverykey)
 
 ***
 
-== Work Bookmarks ==
-* [https://outlook.office.com/owa/ Email]
-* [https://outlook-sdf.office.com/owa/?path=/calendar/view/Month Calendar]
-* [https://teams.microsoft.com Teams]
-* [https://intunewiki.com/wiki/User:Chblac@microsoft.com Personal Bookmarks]
-* [https://intunewiki.com/wiki/Karthics_team_bookmarks Team Bookmarks]
+# Work Bookmarks
+* [Email](https://outlook.office.com/owa/)
+* [Calendar](https://outlook-sdf.office.com/owa/?path=/calendar/view/Month)
+* [Teams](https://teams.microsoft.com
+* [Personal Bookmarks](https://intunewiki.com/wiki/User:Chblac@microsoft.com)
+* [Team Bookmarks](https://intunewiki.com/wiki/Karthics_team_bookmarks)

@@ -11,6 +11,6 @@
 # Work Bookmarks
 * [Email](https://outlook.office.com/owa/)
 * [Calendar](https://outlook-sdf.office.com/owa/?path=/calendar/view/Month)
-* [Teams](https://teams.microsoft.com
+* [Teams](https://teams.microsoft.com)
 * [Personal Bookmarks](https://intunewiki.com/wiki/User:Chblac@microsoft.com)
 * [Team Bookmarks](https://intunewiki.com/wiki/Karthics_team_bookmarks)
